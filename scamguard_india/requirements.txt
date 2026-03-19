@@ -1,0 +1,10 @@
+# ScamGuard India — Requirements
+# Install with: pip install -r requirements.txt
+
+Flask>=3.0.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+requests>=2.31.0
+
+# Optional: For better image preprocessing
+# opencv-python>=4.8.0
